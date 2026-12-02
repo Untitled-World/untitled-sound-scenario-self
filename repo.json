@@ -7,5 +7,5 @@
   "keyType": "bundle-name",
   "urlTemplate": "https://untitled-world.github.io/untitled-sound-scenario-self/{path}",
   "deliveryBaseUrl": "https://untitled-world.github.io/untitled-sound-scenario-self/",
-  "status": "planned"
+  "status": "ready"
 }
